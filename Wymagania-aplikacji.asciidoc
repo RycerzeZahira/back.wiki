@@ -5,7 +5,7 @@
 === Rejestracja
 Nowy *użytkownik* musi się zarejestrować aby mieć dostęp do zasobów aplikacji. 
 Podczas rejestracji *użytkownik* podaje email oraz hasło. 
-Email oraz nickname muszą być unikalne.
+Email musi być unikalny.
 
 === Logowanie
 W trakcie logowania *użytkownik* podaje email oraz hasło. 
