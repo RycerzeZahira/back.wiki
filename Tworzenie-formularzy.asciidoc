@@ -1,0 +1,100 @@
+== Pobieranie dostępnych pól w schemacie formularza
+----
+GET: http://localhost:8081/scheme/availableFields
+----
+
+== Tworzenie nowego schematu
+----
+POST: http://localhost:8081/form/create
+{
+    "groupCode":"VTXL59VL3REM0V9X6DR58Q2P6XOFM95J",
+    "expiredDate":"2018-10-15",
+    "root": {
+        "type":"GROUP",
+        "code":"ROOT",
+        "name":"Nowy formularz",
+        "parent":null,
+        "elements": [
+                {
+                    "type":"BOOLEAN",
+                    "code":"PRESENT",
+                    "name":"Present",
+                    "parent":"ROOT"
+                }, 
+                {
+                    "type":"STRING",
+                    "code":"INDEX",
+                    "name":"Index",
+                    "parent":"ROOT"
+                }
+            ]
+    }
+}
+----
+
+== Pobieranie grup oraz formularzy znajdujących się w danej grupie w których znajduje się użytkownik
+
+----
+GET: http://localhost:8081/form/group/${group}
+----
+
+Przykładowa odpowiedź: 
+----
+[
+    {
+        "group": {
+            "moderator": {
+                "email": "admin@example.com",
+                "isLocked": false
+            },
+            "users": [],
+            "name": "group",
+            "code": "0X5HSPJK6JK6L32NH320Y09P9PHO59U5"
+        },
+        "expiredDate": "2018-10-15",
+        "root": {
+            "code": "ROOT",
+            "name": "Nowy formularz",
+            "type": "GROUP",
+            "elements": [
+                {
+                    "code": "PRESENT",
+                    "name": "Present",
+                    "type": "BOOLEAN"
+                },
+                {
+                    "code": "INDEX",
+                    "name": "Index",
+                    "type": "STRING"
+                }
+            ]
+        },
+        "code": "WHVU6AJWLKATW0UQHH60E36QYHP3J0KF",
+        "answers": []
+    }
+]
+----
+
+== Zapisywanie odpowiedzi
+----
+POST: http://localhost:8081/form/save
+{
+    "formCode":"222JFQWAA8SCSSPJKECNEXKWIG2Q6JI9",
+    "root":{
+        "type":"GROUP",
+        "code": "ROOT",
+        "element": [
+            {
+                "type":"BOOLEAN",
+                "code": "PRESENT",
+                "element": false
+            },
+            {
+                "type":"STRING",
+                "code": "INDEX",
+                "element":"202322"
+            }
+        ]
+    }
+}
+----
