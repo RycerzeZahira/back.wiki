@@ -4,6 +4,14 @@ GET: http://localhost:8081/scheme/availableFields
 ----
 
 == Tworzenie nowego schematu
+Aby stworzyć formularz trzeba utworzyć grupę, w której będą znajdowały się wszystkie pola. 
+Np.: grupa ROOT.
+Następnie możemy dodawać do niej pola. 
+
+=== Pole GROUP
+Do pola GROUP możemy dodawać te same pola co do grupy ROOT. 
+Z tym, że podczas zapisywania odpowiedzi pole typu GROUP traktuję się jako tablicę pól.
+
 ----
 POST: http://localhost:8081/form/create
 {
