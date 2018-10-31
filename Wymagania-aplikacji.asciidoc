@@ -9,7 +9,7 @@
 
 == Cel
 Celem projektu jest napisanie aplikacji pozwalającej na budowanie formularzy. 
-Dzięki temu będzie można łatwo tworzyć listy użytkowników z zachowaniem RODO :) 
+Dzięki czemu będzie można łatwo tworzyć listy użytkowników z zachowaniem RODO :) 
 
 == Wymagania
 
