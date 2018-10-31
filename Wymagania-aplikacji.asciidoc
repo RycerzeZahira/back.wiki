@@ -1,42 +1,49 @@
-= Wymagania
+= QR code
+.Zespół
+. Mateusz Sędkowski - UI designer
+. Arkadiusz Mordaka - DevOps / Frontend developer
+. Bartłomiej Wysocki - Frontend developer / motywator
+. Damian Kubiak - Backend developer
+. Bartosz Ujazdowski - Backend developer / Scrum master
 
-== Autoryzacja
+== Cel
+Celem projektu jest napisanie aplikacji pozwalającej na budowanie formularzy. 
+Dzięki temu będzie można łatwo tworzyć listy użytkowników z zachowaniem RODO :) 
 
-=== Rejestracja
+== Wymagania
+
+=== Autoryzacja
+==== Rejestracja
 Nowy *użytkownik* musi się zarejestrować aby mieć dostęp do zasobów aplikacji. 
 Podczas rejestracji *użytkownik* podaje email oraz hasło. 
 Email musi być unikalny.
 
-=== Logowanie
+==== Logowanie
 W trakcie logowania *użytkownik* podaje email oraz hasło. 
 Zwracany jest wtedy access token dzięki, któremu *użytkownik* jest uwierzytelniany
 
-== Grupy
+=== Grupy
 
-=== Zakładanie grupy
+==== Zakładanie grupy
 *Użytkownik* ma możliwość założenia grup. 
 W trakcie zakładania grupy użytkownik definiuje nazwę grupy. 
 *Użytkownik*, który założył grupę jest *moderatorem* tej grupy.
 
-=== Dodawanie użytkowników
+==== Dodawanie użytkowników
 *Moderator* grupy może dodać *użytkowników* do grupy. 
 
-=== Dodawanie formularzy
+==== Dodawanie formularzy
 *Moderator* może dodawać nowe formularze do grupy.
-*Moderator* podczas dodawania nowego formularza definiuje jego pola oraz może zdefiniować datę, która określa koniec możliwości wypełniania formularza przez *użytkowników* w grupie.
+*Moderator* podczas dodawania nowego formularza definiuje jego pola oraz może zdefiniować datę, która określa koniec możliwości wypełniania formularza przez *użytkowników* w grupie. 
 
-=== Prośba o dołączenie do grupy 
-W przypadku gdy grupa jest publiczna *użytkownik* nie będący w grupie może poprosić o dołączenie do podanej grupy.
-Tylko *moderator* grupy ma możliwość akceptacji prośby. 
-
-=== Wypełnianie formularzy
+==== Wypełnianie formularzy
 *Użytkownik* po wejściu do grupy widzi formularze, które może wypełnić oraz czas do kiedy może to zrobić. 
 
-=== Przesyłanie formularzy 
+==== Przesyłanie formularzy 
 Metoda przesyłania formularza jest definiowana przez *moderatora*. 
 Formularz można przesłać za pomocą QR codu lub bezpośrednio do aplikacji przez internet.
 Formularz można przesłać po wypełnieniu wszystkich pól
 
-=== Generowanie plików CSV
+==== Generowanie plików CSV
 *Moderator* grupy może zażądać wygenerowania pliku CSV, który będzie zawierał odpowiedzi z podanego formularza. 
 Plik CSV zostanie przesłany na maila *moderatora* grupy.
