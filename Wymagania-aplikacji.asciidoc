@@ -1,19 +1,25 @@
 = QR code
 
 .Zespół
-. Mateusz Sędkowski - UI designer
-. Arkadiusz Mordaka - DevOps / Frontend developer
-. Bartłomiej Wysocki - Frontend developer / motywator
-. Damian Kubiak - Backend developer
-. Bartosz Ujazdowski - Backend developer / Scrum master
+. Mateusz Sędkowski - 202290
+. Arkadiusz Mordaka - 202241
+. Bartłomiej Wysocki - 202341
+. Damian Kubiak - 202205
+. Bartosz Ujazdowski - 202322
 
 == Cel
 Celem projektu jest napisanie aplikacji pozwalającej na budowanie formularzy. 
-Dzięki czemu będzie można łatwo tworzyć listy użytkowników z zachowaniem RODO :) 
+Formularze mogą zawierać dowolną ilość pól z różnymi typami .
+Formularze mają być udostępniane tylko dla użytkowników będących w danej grupie. 
+Każdy użytkownik będzie mógł wypełnić formularz do czasu jego wygaśnięcia. 
+Moderator grupy będzie mógł pobrać plik csv z odpowiedziami użytkowników. 
+Dzięki czemu będzie można łatwo tworzyć listy użytkowników z zachowaniem RODO.
 
 == Wymagania
 
 === Autoryzacja
+Autoryzacja użytkownika odbywa się za pomocą tokenów JWT. 
+
 ==== Rejestracja
 Nowy *użytkownik* musi się zarejestrować aby mieć dostęp do zasobów aplikacji. 
 Podczas rejestracji *użytkownik* podaje email oraz hasło. 
